@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="1feladat/1feladat.csproj" />
+  <Project Path="CsillagPiramis/CsillagPiramis.csproj" />
+  <Project Path="Jatek/Jatek.csproj" />
+</Solution>
